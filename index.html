@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heartbreak Chemical Reactions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 2.2rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .reaction-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .reaction-item {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+        }
+
+        .reaction-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            border-color: #ff9a9e;
+        }
+
+        .emoji {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .number {
+            font-weight: bold;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .name {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .description {
+            font-size: 0.85rem;
+            color: #777;
+        }
+
+        .summary-section {
+            background: linear-gradient(45deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .summary-section:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .summary-title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .speaking-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #ff9a9e;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: none;
+            z-index: 1000;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+
+        @media (max-width: 600px) {
+            .reaction-list {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="speaking-indicator">🎤 Speaking...</div>
+    
+    <div class="container">
+        <h1>10 Love Chemical Reactions For Heartbreak Recovery</h1>
+        
+        <div class="reaction-list">
+            <!-- Reaction Items -->
+            <div class="reaction-item" data-text="Denial: The initial stage where you refuse to accept the breakup. Like a chemical compound resisting reaction." data-voice="en-US-Wavenet-D">
+                <span class="emoji">🧪</span>
+                <div class="number">1.</div>
+                <div class="name">Denial</div>
+                <div class="description">Refusal to accept reality</div>
+            </div>
+
+            <div class="reaction-item" data-text="Anger: The explosive emotional reaction where frustration boils over like a volatile substance." data-voice="en-US-Wavenet-B">
+                <span class="emoji">🔥</span>
+                <div class="number">2.</div>
+                <div class="name">Anger</div>
+                <div class="description">Emotional explosion phase</div>
+            </div>
+
+            <div class="reaction-item" data-text="Bargaining: Attempting to negotiate or make deals, similar to trying different catalysts to reverse the reaction." data-voice="en-US-Wavenet-F">
+                <span class="emoji">💬</span>
+                <div class="number">3.</div>
+                <div class="name">Bargaining</div>
+                <div class="description">Negotiation attempts</div>
+            </div>
+
+            <div class="reaction-item" data-text="Depression: The low-energy state where emotions settle like sediment at the bottom of a flask." data-voice="en-US-Wavenet-E">
+                <span class="emoji">😔</span>
+                <div class="number">4.</div>
+                <div class="name">Depression</div>
+                <div class="description">Emotional low point</div>
+            </div>
+
+            <div class="reaction-item" data-text="Acceptance: Finally coming to terms with the situation, like a stable end product after the reaction completes." data-voice="en-US-Wavenet-A">
+                <span class="emoji">✅</span>
+                <div class="number">5.</div>
+                <div class="name">Acceptance</div>
+                <div class="description">Embracing the truth</div>
+            </div>
+
+            <div class="reaction-item" data-text="Detachment: Gradually letting go emotionally, like separating compounds through distillation." data-voice="en-US-Wavenet-G">
+                <span class="emoji">🚀</span>
+                <div class="number">6.</div>
+                <div class="name">Detachment</div>
+                <div class="description">Emotional separation</div>
+            </div>
+
+            <div class="reaction-item" data-text="Self-Care: Focusing on personal well-being, like nourishing the soil before planting new seeds." data-voice="en-US-Wavenet-H">
+                <span class="emoji">💆‍♀️</span>
+                <div class="number">7.</div>
+                <div class="name">Self-Care</div>
+                <div class="description">Personal healing focus</div>
+            </div>
+
+            <div class="reaction-item" data-text="New Beginnings: Embracing fresh starts, like watching new chemical bonds form after the old ones break." data-voice="en-US-Wavenet-I">
+                <span class="emoji">🌱</span>
+                <div class="number">8.</div>
+                <div class="name">New Beginnings</div>
+                <div class="description">Fresh opportunities</div>
+            </div>
+
+            <div class="reaction-item" data-text="Forgiveness: Letting go of resentment, like neutralizing toxins in a solution to create balance." data-voice="en-US-Wavenet-J">
+                <span class="emoji">❤️</span>
+                <div class="number">9.</div>
+                <div class="name">Forgiveness</div>
+                <div class="description">Releasing negativity</div>
+            </div>
+
+            <div class="reaction-item" data-text="Moving Forward: Taking concrete steps toward growth, like observing the products of a successful reaction." data-voice="en-US-Wavenet-K">
+                <span class="emoji">🏃‍♂️</span>
+                <div class="number">10.</div>
+                <div class="name">Moving Forward</div>
+                <div class="description">Progressive action</div>
+            </div>
+        </div>
+
+        <div class="summary-section" data-text="Summary: This journey through heartbreak follows a natural progression, much like chemical reactions. From denial to acceptance, each stage serves a purpose in the healing process. Remember that healing takes time and self-compassion is key to moving forward stronger than before.">
+            <div class="summary-title">📝 Summary & Healing Journey</div>
+            <div class="description">Click to hear the complete recovery guide</div>
+        </div>
+    </div>
+
+    <script>
+        // Check for speech synthesis support
+        const synth = window.speechSynthesis;
+
+        function speak(text, voiceName) {
+            if (!synth) {
+                alert('Speech synthesis not supported in your browser');
+                return;
+            }
+
+            // Cancel any ongoing speech
+            synth.cancel();
+
+            // Create utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Find specific voice
+            const voices = synth.getVoices();
+            const selectedVoice = voices.find(v => v.name === voiceName) || voices[0];
+            utterance.voice = selectedVoice;
+            
+            // Configure speech parameters
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+
+            // Show speaking indicator
+            document.querySelector('.speaking-indicator').style.display = 'block';
+            
+            // Start speaking
+            synth.speak(utterance);
+
+            // Hide indicator when done
+            utterance.onend = () => {
+                document.querySelector('.speaking-indicator').style.display = 'none';
+            };
+        }
+
+        // Add click event listeners
+        document.querySelectorAll('.reaction-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const text = item.getAttribute('data-text');
+                const voice = item.getAttribute('data-voice');
+                speak(text, voice);
+            });
+        });
+
+        // Summary click handler
+        document.querySelector('.summary-section').addEventListener('click', () => {
+            const text = document.querySelector('.summary-section').getAttribute('data-text');
+            speak(text, 'en-US-Wavenet-A'); // Default voice for summary
+        });
+
+        // Load voices when ready
+        if (synth.onvoiceschanged !== undefined) {
+            synth.onvoiceschanged = () => {
+                // Voices loaded
+            };
+        }
+    </script>
+</body>
+</html>
